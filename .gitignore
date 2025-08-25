@@ -1,0 +1,30 @@
+/resources/docs
+/node_modules
+/public/hot
+/public/storage
+/public/sitemap*.xml
+/storage/*.key
+/vendor
+/modified
+.DS_Store
+.env
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/storage/app/public/
+/storage/app/storage/
+
+resources/scripts/py_envs/
+
+git rm --cached resources/scripts/province_fees.json \
+git rm --cached resources/scripts/single_province_fees.json \
+resources/scripts/scrape_province_price\ copy.js \
+resources/scripts/scrape_province_price_single.js \
+resources/scripts/single_province_fees.json
+git rm --cached database/migrations/2025_07_21_130154_update_decimal_fields_in_province_master_rate_tables.php \
+
+
+
+.qodo
